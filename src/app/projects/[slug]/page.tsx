@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, Github } from "lucide-react";
+import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { featuredProjects } from "@/data/projects";
 
 export function generateStaticParams() {
@@ -57,7 +57,6 @@ export default async function ProjectDetailPage({
           rel="noreferrer"
           className="inline-flex items-center gap-2 rounded-lg border border-zinc-700 bg-zinc-900 px-4 py-2 text-sm font-medium text-zinc-200 transition hover:border-zinc-500 hover:bg-zinc-800"
         >
-          <Github className="h-4 w-4" />
           View Source
         </a>
         {project.demo && (
