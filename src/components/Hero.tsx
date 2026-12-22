@@ -10,7 +10,8 @@ export default function Hero() {
           alt="xDravynx Labs - Websites / Apps / Digital Innovation"
           width={420}
           height={160}
-          className="h-420 w-full max-w-[420px] object-contain mix-blend-screen sm:max-w-[480px]"
+          priority
+          className="h-auto w-full max-w-[420px] object-contain mix-blend-screen sm:max-w-[480px]"
         />
       </div>
 

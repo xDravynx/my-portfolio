@@ -8,10 +8,10 @@ export default function Navbar() {
           <Image
             src="/logo.png"
             alt="xDravynx Labs"
-            width={420}
-            height={100}
+            width={42}
+            height={30}
             priority
-            className="h-12 w-auto object-contain mix-blend-screen sm:h-24"
+            className="h-10 w-auto object-contain mix-blend-screen sm:h-24"
           />
         </a>
 
