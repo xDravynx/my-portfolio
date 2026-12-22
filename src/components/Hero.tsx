@@ -6,7 +6,7 @@ export default function Hero() {
     <section className="py-16 sm:py-24">
       <div className="mb-8 flex justify-center">
         <Image
-          src="/xdravynx-labs.jpeg"
+          src="/xdravynx-labs.png"
           alt="xDravynx Labs - Websites / Apps / Digital Innovation"
           width={420}
           height={160}
